@@ -1,6 +1,6 @@
 ## Changelog
 
-## [1.0.2] - 2026-11-26
+## [1.0.2] - 2026-11-29
 
 ### Fixed
 - **Linux/macOS Archive Compatibility:** Switched `.zip` packaging from PowerShell to 7-Zip (`7z`) so archive directory paths use forward slashes (`/`).
